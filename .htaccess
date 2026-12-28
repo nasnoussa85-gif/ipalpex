@@ -1,0 +1,226 @@
+# Apache config for the static IPALPEX export (written by scripts/import-wp.py)
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+Options -Indexes
+AddDefaultCharset utf-8
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+# Never serve the SMTP config
+<Files "ipalpex-smtp-config.php">
+  Require all denied
+</Files>
+
+# ---- 301 redirects from the old WordPress site ----
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3910(&|$)
+  RewriteRule ^(index\.php)?$ /actualites/ipa-a-participe-au-dernier-salon-mce-mostra-convegno-de-milan/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3915(&|$)
+  RewriteRule ^(index\.php)?$ /actualites/comme-d-habitude-ipa-sera-exposant-au-prochain-salon-ish-a-frankfort/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3469(&|$)
+  RewriteRule ^(index\.php)?$ /produits/tube-multicouches-ipalpex-pex-al-pex/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3473(&|$)
+  RewriteRule ^(index\.php)?$ /produits/tube-gorge/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3475(&|$)
+  RewriteRule ^(index\.php)?$ /produits/tube-pre-gaine/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3477(&|$)
+  RewriteRule ^(index\.php)?$ /produits/tube-ppr-ipa-green/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3482(&|$)
+  RewriteRule ^(index\.php)?$ /produits/rm-raccord-male-droit/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3504(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3515(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3602(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3612(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3615(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3618(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3621(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3625(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3629(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3632(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3635(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3638(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3643(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3646(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3649(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3652(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3655(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3658(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3661(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3664(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3667(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3670(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3673(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3676(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3679(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3682(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3685(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3688(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3691(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3694(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3697(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3700(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3703(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3706(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3709(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3712(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3715(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3718(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3721(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3724(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3727(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3758(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=254(&|$)
+  RewriteRule ^(index\.php)?$ /produits/coupe-tube/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3202(&|$)
+  RewriteRule ^(index\.php)?$ /produits/resine/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3204(&|$)
+  RewriteRule ^(index\.php)?$ /produits/raccord-femelle-droit-a-visser/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3206(&|$)
+  RewriteRule ^(index\.php)?$ /produits/raccords-a-sertir-en-laiton-chrome/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3208(&|$)
+  RewriteRule ^(index\.php)?$ /produits/tube-d-alimentation/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3210(&|$)
+  RewriteRule ^(index\.php)?$ /produits/clage-mdh-6-5-7-230/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3212(&|$)
+  RewriteRule ^(index\.php)?$ /produits/couple-thermostatique/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=837(&|$)
+  RewriteRule ^(index\.php)?$ /? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=50(&|$)
+  RewriteRule ^(index\.php)?$ /produits/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=8(&|$)
+  RewriteRule ^(index\.php)?$ /produits/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3322(&|$)
+  RewriteRule ^(index\.php)?$ /presentation/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3359(&|$)
+  RewriteRule ^(index\.php)?$ /caracteristiques/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3368(&|$)
+  RewriteRule ^(index\.php)?$ /certificats/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3420(&|$)
+  RewriteRule ^(index\.php)?$ /telechargements/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3428(&|$)
+  RewriteRule ^(index\.php)?$ /actualites/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=3493(&|$)
+  RewriteRule ^(index\.php)?$ /bim/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1586(&|$)
+  RewriteRule ^(index\.php)?$ /contact/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)(page_id|p|cat|tag|author|m|s|feed|lang|product|product_cat|post_type)=
+  RewriteRule ^(index\.php)?$ /? [R=301,L]
+  RewriteRule ^index\.php$ /? [R=301,L]
+</IfModule>
+
+RedirectMatch 301 ^/2022/09/16/ipa\-a\-participe\-au\-dernier\-salon\-mce\-mostra\-convegno\-de\-milan\-qui\-sest\-tenu\-du\-28\-juin\-au\-1er\-juillet\-2022/?$ /actualites/ipa-a-participe-au-dernier-salon-mce-mostra-convegno-de-milan/
+RedirectMatch 301 ^/2022/09/16/comme\-dhabitude\-ipa\-sera\-exposant\-au\-prochain\-salon\-ish\-a\-frankfort/?$ /actualites/comme-d-habitude-ipa-sera-exposant-au-prochain-salon-ish-a-frankfort/
+RedirectMatch 301 ^/produit/tube\-multicouches\-ipalpex\-pex\-al\-pex/?$ /produits/tube-multicouches-ipalpex-pex-al-pex/
+RedirectMatch 301 ^/produit/tube\-gorge/?$ /produits/tube-gorge/
+RedirectMatch 301 ^/produit/tube\-pre\-gaine/?$ /produits/tube-pre-gaine/
+RedirectMatch 301 ^/produit/tube\-ppr\-ipa\-green/?$ /produits/tube-ppr-ipa-green/
+RedirectMatch 301 ^/produit/rm\-raccord\-male\-droit/?$ /produits/rm-raccord-male-droit/
+RedirectMatch 301 ^/produit/ipa_coude\-intermediaire\-90_16x2\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_coude\-intermediaire\-90_20x2\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_coude\-intermediaire\-90_26x3\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_coude\-intermediaire\-a\-visser\-16x2\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-intermediaire\-a\-sertir\-o16_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-intermediaire\-a\-visser_blue_20x2\-0/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-intermediaire\-a\-visser_blue_26x2\-0/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-intermediaire\-a\-visser_blue_16x2\-0/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_te\-intermediaire\-16x2\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_te\-intermediaire\-a\-visser\-16x2\-0_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-male\-droit\-a\-visser_blue_16x1\-2/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-male\-droit\-a\-visser_blue_16x3\-8/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-male\-droit\-a\-visser_blue_20x3\-4/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-femelle\-droit\-a\-visser_blue_16x2\-0x1\-2/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_raccord\-femelle\-droit\-a\-visser_blue_20x2\-0x1\-2/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-2\-voies\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-2\-voies\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-3\-voies\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-3\-voies\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-4\-voies\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-4\-voies\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-5\-voies\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_collecteur\-incline\-5\-voies\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_bouchon\-collecteur\-femelle\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_bouchon\-collecteur\-femelle\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_bouchon\-collecteur\-male\-1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_bouchon\-collecteur\-male\-3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_vanne\-coudee\-femelle\-o20x3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_vanne\-coudee\-femelle\-o26x1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_vanne\-coudee\-male\-o20x3\-4_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_vanne\-coudee\-male\-o26x1_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_bi\-applique\-terminaux\-tube\-16\-_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_support\-double\-de\-fixation\-collecteur/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_robinet\-equerre\-o16_blue/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_tube\-multiciuches_ipalpex\-pex\-b\-al\-pex\-b/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_tube\-pp\-rct_ipaclim/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_tube\-pp\-rct_ipawater/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_pre\-gaine_bleu/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_pre\-gaine_rouge/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_pre\-isole_bleu/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_pre\-isole_rouge/?$ /bim/
+RedirectMatch 301 ^/produit/ipa_te\-de\-reglage\-o16_blue/?$ /bim/
+RedirectMatch 301 ^/produit/intuos\-manga/?$ /produits/coupe-tube/
+RedirectMatch 301 ^/produit/resine/?$ /produits/resine/
+RedirectMatch 301 ^/produit/raccord\-femelle\-droit\-a\-visser/?$ /produits/raccord-femelle-droit-a-visser/
+RedirectMatch 301 ^/produit/raccords\-a\-sertir\-en\-laiton\-chrome/?$ /produits/raccords-a-sertir-en-laiton-chrome/
+RedirectMatch 301 ^/produit/tube\-d\-alimentation/?$ /produits/tube-d-alimentation/
+RedirectMatch 301 ^/produit/clage\-mdh\-6\-5\-7\-230/?$ /produits/clage-mdh-6-5-7-230/
+RedirectMatch 301 ^/produit/couple\-thermostatique/?$ /produits/couple-thermostatique/
+RedirectMatch 301 ^/homepage/?$ /
+RedirectMatch 301 ^/telechargement/?$ /telechargements/
+RedirectMatch 301 ^/(boutique|shop|produit|categorie-produit(/.*)?|etiquette-produit(/.*)?)/?$ /produits/
+RedirectMatch 301 ^/(panier|cart|commander|checkout|mon-compte|my-account(/.*)?|liste-de-souhaits|wishlist|order-tracking|commande(/.*)?)/?$ /
+RedirectMatch 301 ^/category/actualites/?$ /actualites/
+RedirectMatch 301 ^/(category|tag|author|articlebim)(/.*)?/?$ /
+RedirectMatch 301 ^/(19|20)\d\d/\d\d(/\d\d)?/?$ /actualites/
+RedirectMatch 301 ^/feed(/.*)?/?$ /
+RedirectMatch 301 ^/(wp-admin|wp-content|wp-includes|MTD[A-Za-z]+|Mtd[A-Za-z]+)(/.*)?$ /
+RedirectMatch 301 ^/(wp-[a-z-]+|xmlrpc)\.php$ /
+RedirectMatch 301 ^/(readme\.html|license\.txt)$ /

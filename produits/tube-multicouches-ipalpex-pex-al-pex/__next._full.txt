@@ -1,0 +1,150 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/_next/static/chunks/3myrq87zd9p98.js"
+4:"/_next/static/chunks/3e0ejmupjt3p6.js"
+5:I[91563,["$2","$3","$4"],"default"]
+6:I[46083,["$2","$3","$4"],"default"]
+7:I[2971,["$2","$3","$4"],"default"]
+8:I[39756,["$2","$3","$4"],"default"]
+9:I[37457,["$2","$3","$4"],"default"]
+a:"/_next/static/chunks/1rlntqrf3wj4q.js"
+b:I[5014,["$2","$3","$4","$a"],"default"]
+c:I[22016,["$2","$3","$4","$a"],""]
+d:I[85437,["$2","$3","$4","$a"],"Image"]
+22:I[68027,["$2","$3","$4"],"default",1]
+:HL["/_next/static/chunks/0xcmo3x416--t.css","style"]
+:HL["/_next/static/media/0393adb6c4b80dbd-s.p.0zem_9y19rte6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/14eda6073a40dbf6-s.p.35belnv3c2-b-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/278a9fa4a156c562-s.p.27vw08z6_vw0m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/52cb5bd54fd1c42f-s.p.097vcw437jzga.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/59f807b80367cdf8-s.p.2tfobr5_17yq8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8c28cc0ed5fcc31d-s.p.441olqq_uijdr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9186b3d34a1749b3-s.p.0u-s08866kges.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d388bd3e38a4c1a9-s.p.0ig786lf0ff2-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1c:X
+1f:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L20","p":false,"v":null}}]]
+1d:[["children",{"s":{"n":"slug","t":"d","k":"tube-multicouches-ipalpex-pex-al-pex","s":[]},"h":66048,"d":{"r":"$L1e","p":false,"v":"$1c"},"c":"$Q1f"}]]
+1a:[["children",{"s":"produits","h":131584,"d":{"r":"$L1b","p":false,"v":"$1c"},"c":"$Q1d"}]]
+0:{"P":null,"c":["","produits","tube-multicouches-ipalpex-pex-al-pex",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xcmo3x416--t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3myrq87zd9p98.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3e0ejmupjt3p6.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fr","className":"bXDL-W_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#contenu","className":"sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[80] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3","children":"Aller au contenu"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"IPALPEX Tunisie\",\"description\":\"Spécialiste dans la fabrication et la commercialisation de tubes multicouches\",\"url\":\"https://www.ipalpex.com\",\"logo\":\"https://www.ipalpex.com/brand/logo.png\",\"email\":\"info@ipalpex.com\",\"telephone\":\"+216 71 546 404\",\"faxNumber\":\"+216 71 545 558\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Zone Industrielle Ksar Saïd 2086, Douar Hicher Tunis, Tunisie\",\"addressCountry\":\"TN\"},\"sameAs\":[\"https://www.facebook.com/ipalpex/?ref=page_internal\",\"https://twitter.com/ipalpex1?lang=en\",\"https://www.linkedin.com/company/ipalpex/\"]}"}}],["$","$L5",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"logo":{"src":"/brand/logo.png","w":290,"h":90}}],["$","main",null,{"id":"contenu","children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"bg-mist grid min-h-[70vh] place-items-center px-4 py-24 text-center","children":["$","div",null,{"children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"search-x","size":24,"node":[["path",{"d":"m13.5 8.5-5 5","key":"1cs55j"}],["path",{"d":"m8.5 8.5 5 5","key":"a8mexj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}],["path",{"d":"m21 21-4.3-4.3","key":"1qie3q"}]]},"className":"mx-auto size-20 text-brand-dark"}],["$","p",null,{"className":"mt-6 font-display text-7xl font-bold text-brand-dark","children":"404"}],["$","h1",null,{"className":"mt-3 text-2xl","children":"Page introuvable"}],["$","p",null,{"className":"mt-2 text-muted","children":"La page que vous cherchez n’existe pas ou a été déplacée."}],["$","$Lc",null,{"href":"/","className":"btn-primary mt-8","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-4"}]," Retour à l’accueil"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"relative overflow-hidden bg-deep text-white/80","children":[["$","div",null,{"className":"bubbles absolute inset-0 opacity-40"}],["$","div",null,{"className":"container-x relative grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1fr_1.2fr]","children":[["$","div",null,{"children":[["$","div",null,{"className":"inline-block rounded-2xl bg-white px-5 py-4","children":["$","$Ld",null,{"src":"/brand/logo.png","alt":"IPALPEX","width":290,"height":90,"className":"h-12 w-auto"}]}],["$","p",null,{"className":"mt-6 max-w-sm text-sm leading-relaxed","children":"IPA est une société ayant pour objet la fabrication et la commercialisation de tubes multicouches. Consciente de l'enjeu que représentent ce genre de produits, elle a investi dans ce créneau et utilise la technologie la plus performante : la soudure au laser."}]]}],["$","nav",null,{"aria-label":"Plan du site","children":[["$","h2",null,{"className":"text-base uppercase tracking-wider !text-white","children":"Plan du site"}],["$","ul",null,{"className":"mt-5 space-y-2.5 text-sm","children":[["$","li","/",{"children":["$","$Lc",null,{"href":"/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Accueil"}]}],["$","li","/presentation/",{"children":"$Le"}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15"]}]]}],"$L16","$L17"]}],"$L18"]}],"$L19"]}]]}]}]]}],"p":false,"v":null},"c":"$Q1a"},"h":{"r":"$L21","p":false,"v":null}},"m":"$undefined","G":["$22",["$L23"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"JDsstoPcc6ZOUf8bGB266"}
+24:I[90715,["$2","$3","$4"],"default"]
+26:I[97367,["$2","$3","$4"],"OutletBoundary"]
+27:"$Sreact.suspense"
+29:"ViewportBoundary"
+2a:I[97367,["$2","$3","$4"],"$29"]
+2c:"MetadataBoundary"
+2d:I[97367,["$2","$3","$4"],"$2c"]
+e:["$","$Lc",null,{"href":"/presentation/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Présentation"}]
+f:["$","li","/produits/",{"children":["$","$Lc",null,{"href":"/produits/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Produits"}]}]
+10:["$","li","/caracteristiques/",{"children":["$","$Lc",null,{"href":"/caracteristiques/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Caractéristiques"}]}]
+11:["$","li","/bim/",{"children":["$","$Lc",null,{"href":"/bim/","className":"transition hover:text-white hover:underline underline-offset-4","children":"BIM"}]}]
+12:["$","li","/certificats/",{"children":["$","$Lc",null,{"href":"/certificats/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Certificats"}]}]
+13:["$","li","/actualites/",{"children":["$","$Lc",null,{"href":"/actualites/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Actualités"}]}]
+14:["$","li","/contact/",{"children":["$","$Lc",null,{"href":"/contact/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Contact"}]}]
+15:["$","li","/telechargements/",{"children":["$","$Lc",null,{"href":"/telechargements/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Téléchargements"}]}]
+16:["$","div",null,{"children":[["$","h2",null,{"className":"text-base uppercase tracking-wider !text-white","children":"Produits"}],["$","ul",null,{"className":"mt-5 space-y-2.5 text-sm","children":[[["$","li","Raccords à visser",{"children":["$","a",null,{"href":"/produits/?categorie=Raccords%20%C3%A0%20visser","className":"transition hover:text-white hover:underline underline-offset-4","children":"Raccords à visser"}]}],["$","li","Matériel & outillage",{"children":["$","a",null,{"href":"/produits/?categorie=Mat%C3%A9riel%20%26%20outillage","className":"transition hover:text-white hover:underline underline-offset-4","children":"Matériel & outillage"}]}],["$","li","Accessoires chauffage par le sol",{"children":["$","a",null,{"href":"/produits/?categorie=Accessoires%20chauffage%20par%20le%20sol","className":"transition hover:text-white hover:underline underline-offset-4","children":"Accessoires chauffage par le sol"}]}],["$","li","Tubes",{"children":["$","a",null,{"href":"/produits/?categorie=Tubes","className":"transition hover:text-white hover:underline underline-offset-4","children":"Tubes"}]}],["$","li","Raccords à sertir en laiton chromé",{"children":["$","a",null,{"href":"/produits/?categorie=Raccords%20%C3%A0%20sertir%20en%20laiton%20chrom%C3%A9","className":"transition hover:text-white hover:underline underline-offset-4","children":"Raccords à sertir en laiton chromé"}]}],["$","li","Chauffe-eau électrique instantané",{"children":["$","a",null,{"href":"/produits/?categorie=Chauffe-eau%20%C3%A9lectrique%20instantan%C3%A9","className":"transition hover:text-white hover:underline underline-offset-4","children":"Chauffe-eau électrique instantané"}]}],["$","li","Divers",{"children":["$","a",null,{"href":"/produits/?categorie=Divers","className":"transition hover:text-white hover:underline underline-offset-4","children":"Divers"}]}]],["$","li",null,{"children":["$","$Lc",null,{"href":"/bim/","className":"transition hover:text-white hover:underline underline-offset-4","children":"Objets BIM"}]}]]}]]}]
+17:["$","div",null,{"children":[["$","h2",null,{"className":"text-base uppercase tracking-wider !text-white","children":"Contact"}],["$","ul",null,{"className":"mt-5 space-y-3 text-sm","children":[["$","li",null,{"className":"flex gap-3","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"map-pin","size":24,"node":[["path",{"d":"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0","key":"1r0f0z"}],["circle",{"cx":"12","cy":"10","r":"3","key":"ilqhr7"}]]},"className":"mt-0.5 size-4 shrink-0 text-brand-light"}],"Zone Industrielle Ksar Saïd 2086, Douar Hicher Tunis, Tunisie"]}],["$","li",null,{"className":"flex gap-3","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"phone","size":24,"node":[["path",{"d":"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384","key":"9njp5v"}]]},"className":"mt-0.5 size-4 shrink-0 text-brand-light"}],["$","a",null,{"href":"tel:+21671546404","className":"transition hover:text-white hover:underline underline-offset-4","children":"+216 71 546 404"}]]}],["$","li",null,{"className":"flex gap-3","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"printer","size":24,"node":[["path",{"d":"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2","key":"143wyd"}],["path",{"d":"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6","key":"1itne7"}],["rect",{"x":"6","y":"14","width":"12","height":"8","rx":"1","key":"1ue0tg"}]]},"className":"mt-0.5 size-4 shrink-0 text-brand-light"}],"Fax : ","+216 71 545 558"]}],["$","li",null,{"className":"flex gap-3","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"mail","size":24,"node":[["path",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7","key":"132q7q"}],["rect",{"x":"2","y":"4","width":"20","height":"16","rx":"2","key":"izxlao"}]]},"className":"mt-0.5 size-4 shrink-0 text-brand-light"}],["$","a",null,{"href":"mailto:info@ipalpex.com","className":"break-all transition hover:text-white hover:underline underline-offset-4","children":"info@ipalpex.com"}]]}]]}]]}]
+18:["$","div",null,{"className":"relative bg-brand-dark","children":["$","div",null,{"className":"container-x flex flex-col items-center justify-between gap-3 py-4 text-xs text-white sm:flex-row","children":[["$","p",null,{"children":["© ",2026," ","IPALPEX Tunisie",". Tous droits réservés."]}],["$","ul",null,{"className":"flex items-center gap-2 ","children":[["$","li","facebook",{"children":["$","a",null,{"href":"https://www.facebook.com/ipalpex/?ref=page_internal","target":"_blank","rel":"noopener noreferrer","aria-label":"IPALPEX sur Facebook","className":"grid place-items-center rounded-full transition duration-300 hover:-translate-y-0.5 size-8 bg-white text-brand-dark hover:bg-deep hover:text-white","children":["$","svg",null,{"viewBox":"0 0 24 24","className":"size-[45%]","fill":"currentColor","aria-hidden":"true","children":["$","path",null,{"d":"M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.6v3.4h2.7V22H14V11.9h2.7l.4-3.4H14Z"}]}]}]}],["$","li","twitter",{"children":["$","a",null,{"href":"https://twitter.com/ipalpex1?lang=en","target":"_blank","rel":"noopener noreferrer","aria-label":"IPALPEX sur X (Twitter)","className":"grid place-items-center rounded-full transition duration-300 hover:-translate-y-0.5 size-8 bg-white text-brand-dark hover:bg-deep hover:text-white","children":["$","svg",null,{"viewBox":"0 0 24 24","className":"size-[45%]","fill":"currentColor","aria-hidden":"true","children":["$","path",null,{"d":"M18.2 2.3h3.3l-7.2 8.2 8.5 11.2h-6.6l-5.2-6.8-6 6.8H1.7l7.7-8.8L1.3 2.3H8l4.7 6.2 5.5-6.2Zm-1.2 17.4h1.8L7.1 4.2H5.1L17 19.7Z"}]}]}]}],["$","li","linkedin",{"children":["$","a",null,{"href":"https://www.linkedin.com/company/ipalpex/","target":"_blank","rel":"noopener noreferrer","aria-label":"IPALPEX sur LinkedIn","className":"grid place-items-center rounded-full transition duration-300 hover:-translate-y-0.5 size-8 bg-white text-brand-dark hover:bg-deep hover:text-white","children":["$","svg",null,{"viewBox":"0 0 24 24","className":"size-[45%]","fill":"currentColor","aria-hidden":"true","children":["$","path",null,{"d":"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.54h.06c.53-1 1.83-2.04 3.77-2.04 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21H9.5V9.75Z"}]}]}]}]]}]]}]}]
+19:["$","$L24",null,{}]
+1b:["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1e:["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+20:["$","$1","c",{"children":["$L25",[["$","script","script-0",{"src":"/_next/static/chunks/1rlntqrf3wj4q.js","async":true,"nonce":"$undefined"}]],["$","$L26",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]]}]
+21:["$","$1","h",{"children":[null,["$","$L2a",null,{"children":"$L2b"}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":"$L2e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+23:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xcmo3x416--t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+2f:I[96199,["$2","$3","$4","$a"],"Reveal"]
+1c:C
+30:T470,<table>
+<tbody>
+<tr>
+<th>Code</th>
+<th>Conditionnement</th>
+<th>Diamètre</th>
+<th>ø épaiss.mm</th>
+</tr>
+<tr>
+<td>XX 14</td>
+<td>Bobines 100 ml</td>
+<td>-</td>
+<td>14 X 2,0</td>
+</tr>
+<tr>
+<td>XX 16</td>
+<td>Bobines 100 ml</td>
+<td>-</td>
+<td>16 X 2,0</td>
+</tr>
+<tr>
+<td>XX B 16</td>
+<td>Barre 4 ml</td>
+<td>-</td>
+<td>16 X 2,0</td>
+</tr>
+<tr>
+<td>XX 18</td>
+<td>Bobines 100 ml</td>
+<td>-</td>
+<td>18 X 2,0</td>
+</tr>
+<tr>
+<td>XX 20</td>
+<td>Bobines 100 ml</td>
+<td>-</td>
+<td>20 X 2,0</td>
+</tr>
+<tr>
+<td>XX B 20</td>
+<td>Barre 4 ml</td>
+<td>-</td>
+<td>20 X 2,0</td>
+</tr>
+<tr>
+<td>XX 26</td>
+<td>Bobines 50 ml</td>
+<td>-</td>
+<td>26 X 3,0</td>
+</tr>
+<tr>
+<td>XX B 26</td>
+<td>Barre 4 ml</td>
+<td>-</td>
+<td>26 X 3,0</td>
+</tr>
+<tr>
+<td>XX 32</td>
+<td>Bobines 50 ml</td>
+<td>-</td>
+<td>32 X 3,0</td>
+</tr>
+<tr>
+<td>XX B 32</td>
+<td>Barre 4 ml</td>
+<td>-</td>
+<td>32 X 3,0</td>
+</tr>
+<tr>
+<td>XX B 40</td>
+<td>Barre 5 ml</td>
+<td>-</td>
+<td>40 X 3,5</td>
+</tr>
+<tr>
+<td>XX B 50</td>
+<td>Barre 5 ml</td>
+<td>-</td>
+<td>50 X 4,0</td>
+</tr>
+<tr>
+<td>XX B 63</td>
+<td>Barre 5 ml</td>
+<td>-</td>
+<td>63 X 4,5</td>
+</tr>
+</tbody>
+</table>25:[["$","section",null,{"className":"relative isolate overflow-hidden bg-brand-dark","children":[["$","$Ld",null,{"src":"/uploads/banner.jpg","alt":"","fill":true,"priority":true,"sizes":"100vw","className":"-z-20 animate-kenburns object-cover object-right"}],["$","div",null,{"className":"absolute inset-0 -z-10 bg-gradient-to-r from-brand-dark/95 via-brand-dark/75 to-brand-dark/10"}],["$","div",null,{"className":"container-x py-14 sm:py-20","children":["$","$L2f",null,{"y":20,"children":[["$","nav",null,{"aria-label":"Fil d’Ariane","className":"mb-5 flex flex-wrap items-center gap-1 text-sm text-white/80","children":[["$","$Lc",null,{"href":"/","className":"transition hover:text-white","children":"Accueil"}],[["$","span","/produits/",{"className":"flex items-center gap-1","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"size-3.5"}],["$","$Lc",null,{"href":"/produits/","className":"transition hover:text-white","children":"Produits"}]]}]],["$","span",null,{"className":"flex min-w-0 items-center gap-1 text-white","children":[["$","$Lb",null,{"ref":"$undefined","icon":"$25:0:props:children:2:props:children:props:children:0:props:children:1:0:props:children:0:props:icon","className":"size-3.5 shrink-0"}],["$","span",null,{"className":"truncate","children":"Tube multicouches IPALPEX PEX/AL/PEX"}]]}]]}],["$","h1",null,{"className":"max-w-4xl break-words text-3xl leading-tight !text-white sm:text-5xl","children":"Tube multicouches IPALPEX PEX/AL/PEX"}],["$","p",null,{"className":"mt-4 max-w-2xl text-lg italic text-white/90","children":"Pour installations sanitaires et chauffages"}],["$","div",null,{"className":"mt-7 h-1 w-24 rounded-full bg-accent"}]]}]}]]}],["$","section",null,{"className":"container-x grid gap-12 py-20 lg:grid-cols-[1fr_1.15fr]","children":[["$","$L2f",null,{"className":"space-y-4 self-start","children":[["$","div",null,{"className":"relative aspect-square overflow-hidden rounded-3xl border border-line bg-mist","children":["$","span",null,{"className":"absolute inset-0 grid place-items-center p-6 ","children":["$","$Ld",null,{"src":"/uploads/produit-tube-multicouches-ipalpex-pex-al-pex.jpg","alt":"Tube multicouches IPALPEX PEX/AL/PEX","width":130,"height":100,"priority":true,"className":"h-auto max-h-full w-auto max-w-full","style":{"width":208}}]}]}],[["$","a","/uploads/produit-tube-multicouches-ipalpex-pex-al-pex-2.jpg",{"href":"/uploads/produit-tube-multicouches-ipalpex-pex-al-pex-2.jpg","target":"_blank","rel":"noopener noreferrer","className":"block overflow-hidden rounded-3xl border border-line","children":["$","$Ld",null,{"src":"/uploads/produit-tube-multicouches-ipalpex-pex-al-pex-2.jpg","alt":"Tube multicouches IPALPEX PEX/AL/PEX — visuel","width":1200,"height":1200,"sizes":"(min-width:1024px) 45vw, 100vw","className":"w-full transition duration-700 hover:scale-105"}]}]]]}],["$","div",null,{"className":"min-w-0","children":[["$","p",null,{"className":"eyebrow","children":"Tubes"}],["$","p",null,{"className":"mt-5 text-xl text-deep","children":"Pour installations sanitaires et chauffages"}],["$","$L2f",null,{"className":"mt-8","children":[["$","h2",null,{"className":"text-2xl","children":"Caractéristiques du produit"}],["$","div",null,{"className":"mt-5 overflow-x-auto rounded-xl border border-line","children":["$","div",null,{"className":"rich ","dangerouslySetInnerHTML":{"__html":"$30"}}]}]]}],"$L31","$L32"]}]]}],"$L33"]
+34:I[44425,["$2","$3","$4","$a"],"Card"]
+31:["$","div",null,{"className":"mt-10 flex flex-wrap gap-3","children":[["$","$Lc",null,{"href":"/contact/","className":"btn-accent","children":"Demander une information"}],[["$","a","/documents/fiche-tecchnique.pdf",{"href":"/documents/fiche-tecchnique.pdf","target":"_blank","rel":"noopener noreferrer","className":"btn-outline","children":[["$","$Lb",null,{"ref":"$undefined","icon":{"name":"download","size":24,"node":[["path",{"d":"M12 15V3","key":"m9g1x1"}],["path",{"d":"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4","key":"ih7n3h"}],["path",{"d":"m7 10 5 5 5-5","key":"brsn70"}]]},"className":"size-4"}]," ","Fiche technique"]}],["$","a","/documents/catalogue-des-produits.pdf",{"href":"/documents/catalogue-des-produits.pdf","target":"_blank","rel":"noopener noreferrer","className":"btn-outline","children":[["$","$Lb",null,{"ref":"$undefined","icon":"$31:props:children:1:0:props:children:0:props:icon","className":"size-4"}]," ","Catalogue produits"]}],["$","a","/documents/catalogue-ppr.pdf",{"href":"/documents/catalogue-ppr.pdf","target":"_blank","rel":"noopener noreferrer","className":"btn-outline","children":[["$","$Lb",null,{"ref":"$undefined","icon":"$31:props:children:1:0:props:children:0:props:icon","className":"size-4"}]," ","Catalogue ppr"]}]]]}]
+32:["$","$Lc",null,{"href":"/produits/","className":"mt-8 inline-flex items-center gap-2 py-2 text-sm font-bold text-brand-dark","children":[["$","$Lb",null,{"ref":"$undefined","icon":"$0:t:t:d:r:props:children:1:props:children:props:children:2:props:children:2:props:children:props:notFound:0:props:children:props:children:4:props:children:0:props:icon","className":"size-4"}]," Tous les produits"]}]
+33:["$","section",null,{"className":"bg-mist py-20","children":["$","div",null,{"className":"container-x","children":[["$","h2",null,{"className":"text-3xl","children":"Produits similaires"}],["$","div",null,{"className":"mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4","children":[["$","$L34","tube-gorge",{"item":{"slug":"tube-gorge","title":"Tube gorge","cat":"Tubes","text":"Pour installations sanitaires et chauffages","img":{"src":"/uploads/produit-tube-gorge.jpg","w":130,"h":100}}}],["$","$L34","tube-pre-gaine",{"item":{"slug":"tube-pre-gaine","title":"Tube pré-gainé","cat":"Tubes","text":"Pour installations sanitaires et chauffages","img":{"src":"/uploads/produit-tube-pre-gaine.jpg","w":130,"h":100}}}],["$","$L34","tube-ppr-ipa-green",{"item":{"slug":"tube-ppr-ipa-green","title":"Tube PPR IPA Green","cat":"Tubes","text":"Installations de sanitaires et de chauffage","img":{"src":"/uploads/produit-tube-ppr-ipa-green.jpg","w":130,"h":100}}}],["$","$L34","tube-d-alimentation",{"item":{"slug":"tube-d-alimentation","title":"Tube -d- alimentation","cat":"Tubes","text":"","img":{"src":"/uploads/produit-tube-d-alimentation.jpg","w":291,"h":291}}}]]}]]}]}]
+2b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#00a6d6"}]]
+35:I[27201,["$2","$3","$4"],"IconMark"]
+28:null
+2e:[["$","title","0",{"children":"Tube multicouches IPALPEX PEX/AL/PEX | IPALPEX Tunisie"}],["$","meta","1",{"name":"description","content":"Tube multicouches IPALPEX PEX/AL/PEX — Pour installations sanitaires et chauffages. Produit IPA, Tunisie."}],["$","link","2",{"rel":"canonical","href":"https://www.ipalpex.com/produits/tube-multicouches-ipalpex-pex-al-pex/"}],["$","meta","3",{"property":"og:title","content":"Tube multicouches IPALPEX PEX/AL/PEX"}],["$","meta","4",{"property":"og:description","content":"Tube multicouches IPALPEX PEX/AL/PEX — Pour installations sanitaires et chauffages. Produit IPA, Tunisie."}],["$","meta","5",{"property":"og:url","content":"https://www.ipalpex.com/produits/tube-multicouches-ipalpex-pex-al-pex/"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Tube multicouches IPALPEX PEX/AL/PEX"}],["$","meta","8",{"name":"twitter:description","content":"Tube multicouches IPALPEX PEX/AL/PEX — Pour installations sanitaires et chauffages. Produit IPA, Tunisie."}],["$","link","9",{"rel":"icon","href":"/brand/favicon.ico","sizes":"any"}],["$","link","10",{"rel":"icon","href":"/brand/icon.png","type":"image/png"}],["$","link","11",{"rel":"apple-touch-icon","href":"/brand/icon.png"}],["$","$L35","12",{}]]
